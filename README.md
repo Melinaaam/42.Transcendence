@@ -1,6 +1,13 @@
 # 42.Transcendence
+_Projet réalisé par Sarah, Ismail, Saif, Stann et Melina_
 
-Un projet de jeu de Pong multijoueur en temps réel avec une interface web moderne.
+Un projet de jeu de Pong multijoueur 3D en temps réel.
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=BmifBTsAL2Q">
+    <img src="https://img.youtube.com/vi/BmifBTsAL2Q/0.jpg" alt="Demo Video" width="600"/>
+  </a>
+</p>
 
 ## 🎮 Description
 
